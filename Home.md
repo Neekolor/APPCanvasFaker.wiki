@@ -1,1 +1,11 @@
-Welcome to the APPCanvasFaker wiki!
+# APPCanvasFaker
+
+Canvas 指纹随机化伪装模块（基于 libxposed，界面复刻 KernelSU Manager）。
+
+在目标应用进程内 Hook Canvas/Bitmap 的读取与编码路径，用坐标绑定的确定性噪声替换真实渲染结果——指纹**稳定地不同于真实值**，而非随机漂移。
+
+## 页面导航
+
+- [[安装与使用]]：LSPosed 启用、勾选作用域、开启规则、重启目标应用
+- [[验证]]：确认伪装生效的三方比对方法
+- [[常见问题]]：作用域、"勾了不生效"排查、通道探针
